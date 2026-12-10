@@ -1,0 +1,40 @@
+
+# Archivos temporales de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ambientes virtuales
+.venv/
+venv/
+env/
+.conda/
+
+# Configuracion local
+.vscode/
+.idea/
+
+# Archivos temporales
+*.tmp
+*.log
+*.bak
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archivos temporales de Word
+~$*.docx
+
+# Variables de entorno y credenciales
+.env
+.env.*
+*.pem
+*.key
+
+# Cache de herramientas
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
